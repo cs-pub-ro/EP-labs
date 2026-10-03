@@ -1,0 +1,6 @@
+[submodule "vm/framework"]
+	path = vm/framework
+	url = https://github.com/cs-pub-ro/labvm-framework.git
+[submodule "vm/labvm/scripts/files/labvm-dotfiles"]
+	path = vm/labvm/scripts/files/labvm-dotfiles
+	url = https://github.com/cs-pub-ro/labvm-dotfiles.git
