@@ -22,7 +22,7 @@ pkg_install --no-install-recommends clang
 
 # Lab 06 - Network monitoring: throughput tests & one-shot NTP client
 # (ntpdate was dropped from Debian; `ntpd -q <server>` is the equivalent)
-pkg_install --no-install-recommends iperf3 openntpd
+pkg_install --no-install-recommends iperf3 openntpd ntpsec-ntpdate
 
 # Lab 06 - pwru (cloned & built from source during the lab): its build deps
 pkg_install --no-install-recommends libbpf-dev libelf-dev zlib1g-dev
